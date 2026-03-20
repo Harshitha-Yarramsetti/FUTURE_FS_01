@@ -1,0 +1,149 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 2px solid #eee;
+}
+
+header h1 {
+    color: #4b2e2e; /* dark brown */
+    font-size: 36px;
+}
+
+header p {
+    color: #666;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* SECTIONS */
+section {
+    background: #ffffff;
+    margin: 20px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 10px;
+}
+
+/* HEADINGS */
+h2 {
+    color: #4b2e2e;
+    margin-bottom: 15px;
+}
+
+/* LISTS */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* PROJECT */
+.project {
+    background: #faf7f5;
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 4px solid #4b2e2e;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-3px);
+}
+
+/* CERTIFICATION CARDS */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    width: 260px;
+    border-radius: 10px;
+    border-top: 3px solid #4b2e2e;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background: #4b2e2e;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* BUTTON */
+button {
+    background: #4b2e2e;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3a2323;
+}
+
+/* FOOTER */
+footer {
+    background: #4b2e2e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* BROWN TEXT HIGHLIGHT */
+.brown-text {
+    color: #4b2e2e;
+}
